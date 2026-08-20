@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the accompanying paper."
+title: "Code for Feasible and Novel Synthetic Population Generation with Tabular and Sequential Travel Attributes"
+type: software
+authors:
+  - family-names: "Abbasi"
+    given-names: "Farbod"
+  - family-names: "Patterson"
+    given-names: "Zachary"
+  - family-names: "Farooq"
+    given-names: "Bilal"
+preferred-citation:
+  type: article
+  title: "Feasible and Novel Synthetic Population Generation with Tabular and Sequential Travel Attributes"
+  authors:
+    - family-names: "Abbasi"
+      given-names: "Farbod"
+    - family-names: "Patterson"
+      given-names: "Zachary"
+    - family-names: "Farooq"
+      given-names: "Bilal"
